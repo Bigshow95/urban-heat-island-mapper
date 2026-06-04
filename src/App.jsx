@@ -14,7 +14,7 @@ import {
   Trees,
   Waves
 } from 'lucide-react'
-import { locations, solutions, subjectCards } from './data'
+import { locations, recommendationPlans, solutions, subjectCards } from './data'
 import kazakhstanMap from './assets/kazakhstan-map.svg'
 
 const riskStyles = {
@@ -94,6 +94,7 @@ function App() {
 
   const activeRisk = riskStyles[getRiskLevel(selectedLocation.heatRiskScore)]
   const calculatorRisk = riskStyles[getRiskLevel(calculatorScore)]
+  const recommendationPlan = recommendationPlans.find((plan) => plan.score === calculatorScore)
 
   return (
     <main className="min-h-screen bg-[#f4fbf7] text-slate-900">
@@ -219,6 +220,7 @@ function App() {
                 Formula: 0.4 x building density + 0.4 x missing vegetation + 0.2 x surface temperature factor.
               </p>
             </div>
+            <RecommendationCard plan={recommendationPlan} score={calculatorScore} compact />
           </div>
 
           <div className="rounded-[2rem] border border-slate-200 bg-slate-50 p-6 shadow-soft">
@@ -273,6 +275,36 @@ function App() {
           <SectionHeader eyebrow="Mitigation Toolkit" title="Sustainable Cooling Solutions" inverted>
             Each solution is practical, science-based, and connected to one subject area.
           </SectionHeader>
+          <div className="mb-6 grid gap-5 lg:grid-cols-[0.82fr_1.18fr]">
+            <RecommendationCard plan={recommendationPlan} score={calculatorScore} inverted />
+            <div className="rounded-[1.5rem] border border-white/10 bg-white/[0.06] p-5">
+              <p className="text-sm font-bold uppercase tracking-[0.15em] text-emerald-200">Increasing complexity</p>
+              <h3 className="mt-2 text-xl font-black text-white">Score-based mitigation ladder</h3>
+              <div className="mt-4 grid grid-cols-5 gap-2">
+                {recommendationPlans.map((plan) => {
+                  const level = riskStyles[getRiskLevel(plan.score)]
+                  const active = plan.score === calculatorScore
+
+                  return (
+                    <div
+                      key={plan.score}
+                      className={`rounded-2xl border p-3 transition ${
+                        active
+                          ? 'border-white bg-white text-slate-950 shadow-glow'
+                          : 'border-white/10 bg-slate-900/70 text-slate-300'
+                      }`}
+                    >
+                      <div className="flex items-center justify-between gap-2">
+                        <span className={`h-2.5 w-2.5 rounded-full ${level.marker}`} />
+                        <span className="text-sm font-black">{plan.score}/10</span>
+                      </div>
+                      <p className={`mt-2 text-xs font-bold ${active ? 'text-slate-700' : 'text-slate-400'}`}>{plan.focus}</p>
+                    </div>
+                  )
+                })}
+              </div>
+            </div>
+          </div>
           <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-5">
             {solutions.map((solution, index) => {
               const Icon = solutionIcons[index]
@@ -436,6 +468,48 @@ function AboutWebsite() {
         </div>
       </div>
     </section>
+  )
+}
+
+function RecommendationCard({ plan, score, compact = false, inverted = false }) {
+  const level = riskStyles[getRiskLevel(score)]
+
+  return (
+    <div
+      className={`mt-6 rounded-[1.5rem] border p-5 ${
+        inverted
+          ? 'border-white/10 bg-white/[0.06] text-white'
+          : `${level.card} text-slate-950`
+      } ${compact ? '' : 'lg:mt-0'}`}
+    >
+      <div className="flex flex-wrap items-start justify-between gap-3">
+        <div>
+          <p className={`text-sm font-bold uppercase tracking-[0.15em] ${inverted ? 'text-emerald-200' : 'text-slate-500'}`}>
+            Calculator recommendation
+          </p>
+          <h3 className={`mt-2 text-2xl font-black ${inverted ? 'text-white' : 'text-slate-950'}`}>
+            {plan.focus}
+          </h3>
+        </div>
+        <span className={`rounded-full px-3 py-1 text-sm font-black ring-1 ${level.badge}`}>
+          {score}/10 · {plan.level}
+        </span>
+      </div>
+
+      <p className={`mt-3 text-sm leading-6 ${inverted ? 'text-slate-300' : 'text-slate-600'}`}>
+        These actions are selected from the mitigation toolkit according to the calculated heat risk score.
+        Higher scores receive more complex, system-level interventions.
+      </p>
+
+      <ul className={`mt-4 space-y-2 text-sm leading-6 ${inverted ? 'text-slate-300' : 'text-slate-700'}`}>
+        {plan.actions.map((action) => (
+          <li key={action} className="flex gap-2">
+            <span className={`mt-2 h-1.5 w-1.5 shrink-0 rounded-full ${level.marker}`} />
+            {action}
+          </li>
+        ))}
+      </ul>
+    </div>
   )
 }
 

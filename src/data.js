@@ -265,3 +265,106 @@ export const solutions = [
     ]
   }
 ]
+
+export const recommendationPlans = [
+  {
+    score: 1,
+    level: 'Very low risk',
+    focus: 'Protect existing cooling systems',
+    actions: [
+      'Keep natural vegetation and water systems undisturbed.',
+      'Monitor surface temperature once per season.',
+      'Use the area as a comparison model for hotter urban zones.'
+    ]
+  },
+  {
+    score: 2,
+    level: 'Low risk',
+    focus: 'Prevent future heat buildup',
+    actions: [
+      'Limit unnecessary construction in natural or semi-natural zones.',
+      'Protect tree cover, wetlands, rivers, and lake edges.',
+      'Use basic heat-risk simulation before approving new development.'
+    ]
+  },
+  {
+    score: 3,
+    level: 'Low to moderate risk',
+    focus: 'Use digital monitoring first',
+    actions: [
+      'Create a simple dashboard baseline for vegetation, buildings, and surface temperature.',
+      'Identify small paved hotspots around roads, parking areas, and schools.',
+      'Add shade only where the dashboard shows repeated warming.'
+    ]
+  },
+  {
+    score: 4,
+    level: 'Moderate risk',
+    focus: 'Start targeted greening',
+    actions: [
+      'Plant native drought-resistant trees along the warmest streets.',
+      'Connect isolated parks with small green corridors.',
+      'Add shaded pedestrian areas near schools, bus stops, and public squares.'
+    ]
+  },
+  {
+    score: 5,
+    level: 'Moderate risk',
+    focus: 'Combine greening with reflective surfaces',
+    actions: [
+      'Expand urban green corridors along roads and rivers.',
+      'Replace selected dark asphalt areas with high-albedo pavement.',
+      'Use permeable surfaces where evaporation can help cooling.'
+    ]
+  },
+  {
+    score: 6,
+    level: 'Elevated risk',
+    focus: 'Retrofit heat-absorbing materials',
+    actions: [
+      'Apply cool roof coatings on schools, malls, and public buildings.',
+      'Use reflective pavement in parking lots and wide sidewalks.',
+      'Increase street trees in dense blocks with low vegetation cover.'
+    ]
+  },
+  {
+    score: 7,
+    level: 'High risk',
+    focus: 'Layer several mitigation systems',
+    actions: [
+      'Combine green corridors, cool roofs, and high-albedo pavement in the same district.',
+      'Create shaded pedestrian routes between homes, schools, parks, and transport stops.',
+      'Use the dashboard to compare before-and-after risk scenarios.'
+    ]
+  },
+  {
+    score: 8,
+    level: 'Very high risk',
+    focus: 'Add planning rules and district retrofits',
+    actions: [
+      'Require minimum green-space percentages in high-risk zones.',
+      'Limit building density where airflow is already reduced.',
+      'Incentivize green roofs and reflective materials in commercial districts.'
+    ]
+  },
+  {
+    score: 9,
+    level: 'Severe risk',
+    focus: 'Launch an urban heat action plan',
+    actions: [
+      'Prioritize vulnerable neighborhoods for tree planting, shade, and cooling centers.',
+      'Retrofit roofs, roads, and public spaces at district scale.',
+      'Use zoning policy to stop new construction from increasing the heat burden.'
+    ]
+  },
+  {
+    score: 10,
+    level: 'Extreme risk',
+    focus: 'Redesign the urban system',
+    actions: [
+      'Combine city-wide green infrastructure, strict heat zoning, and reflective construction standards.',
+      'Redesign transport corridors and building layouts to improve airflow.',
+      'Use continuous simulation to test every major urban planning decision.'
+    ]
+  }
+]
