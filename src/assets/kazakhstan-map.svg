@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1784 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Regional map of Kazakhstan</title>
+  <desc id="desc">A colorful regional map of Kazakhstan used as the dashboard map background.</desc>
+  <rect width="1784" height="1000" fill="#ffffff"/>
+  <g stroke="#77777c" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="#9edbd8" d="M16 331l34-66 42-31 31 12 19 62 43-18 1-56 52 0 42-54 69 18 81-20 37 88 55 11 49 32 23 72-28 65-88 7-59 56-112-35-118 36-103-1-72-37z"/>
+    <path fill="#b7ca95" d="M29 390l157 3 87-21 81 24 31 96 25 78-66-12-57 10-77 20-67-82-87-4-42-54z"/>
+    <path fill="#8bdcab" d="M114 600l104 8 94-40 96-10-30 197-36 153-22 0-46-91-104 19-61-52 20-74-29-58z"/>
+    <path fill="#b2deb9" d="M366 254l58 52 71-38 105 17 89 58 35-41 75 22 78 102-43 72-99 13-95 96-232 47-21-191 11-105z"/>
+    <path fill="#ffe1a0" d="M509 639l130-28 75-102 92-3 64 75 101 54 104 4-13 129-86 40-125-13-77 8-88-13z"/>
+    <path fill="#eab58e" d="M742 495l72-84 91 30 74-83 71 14 41 75 77 22-4 160-143 10-104-2-89-6-93-60z"/>
+    <path fill="#f5cfac" d="M858 879l81-58 82-105 85-68 47 111-37 105-74 56-53 74-93-39z"/>
+    <path fill="#d9eab0" d="M1023 638l204-15 57-57 132 9 19 127-77 123-107-12-65 31-108-6z"/>
+    <path fill="#f8bda3" d="M1086 316l116 3 65-19 123 40 13 125-50 99-160 58-78-11-16-148-91-45z"/>
+    <path fill="#91c5f3" d="M844 202l21-146 99-36 107-13 59 31 28 117 48 49-7 115-132 29-93-30-81 11z"/>
+    <path fill="#b3c6de" d="M875 54l133-45 52-38 71 22 58 46-7 71 51-33 45 41-4 63-68 29-98-53-44-53-91 61-98 36z"/>
+    <path fill="#c9bade" d="M1203 203l61-23 43-87 60-33 40 82 81 54 69 83-26 48-88-34-53 73-131-56z"/>
+    <path fill="#c986b6" d="M1402 318l78-47 111-33 67 41 106 18 13 122-76 102-113 61-157-70-35-83z"/>
+    <path fill="#e2b8d4" d="M1612 268l99 52 73-10 0 155-46 34-94-17-70 36-65-21 65-102z"/>
+    <path fill="#b6758e" d="M1351 568l124-63 134 69-2 49-84 92-114 22-78-59-9-109z"/>
+    <path fill="#f492bd" d="M1225 625l103-55 12 109 80 59 117-14 42 77-45 15-143-10-97 15-55-58z"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="800" text-anchor="middle">
+    <text x="220" y="330" font-size="36" fill="#00635d">WEST KAZ.</text>
+    <text x="238" y="456" font-size="36" fill="#4d8e00">ATYRAU</text>
+    <text x="237" y="690" font-size="36" fill="#00843c">MANGYSTAU</text>
+    <text x="545" y="456" font-size="36" fill="#008e30">AKTOBE</text>
+    <text x="750" y="698" font-size="36" fill="#c89000">KYZYLORDA</text>
+    <text x="936" y="513" font-size="36" fill="#c54d00">ULYTAU</text>
+    <text x="1240" y="491" font-size="36" fill="#d51d12">KARAGANDA</text>
+    <text x="1160" y="742" font-size="36" fill="#58a000">JAMBYL</text>
+    <text x="1012" y="932" font-size="36" fill="#f46600">TURKISTAN</text>
+    <text x="1022" y="241" font-size="36" fill="#0871d8">AKMOLA</text>
+    <text x="1010" y="118" font-size="36" fill="#004b69">NORTH KAZ.</text>
+    <text x="742" y="253" font-size="36" fill="#0871d8">KOSTANAY</text>
+    <text x="1299" y="239" font-size="36" fill="#5d3c75">PAVLODAR</text>
+    <text x="1490" y="432" font-size="36" fill="#6b2b5f">ABAI</text>
+    <text x="1668" y="347" font-size="36" fill="#a01276">EAST KAZ.</text>
+    <text x="1466" y="613" font-size="36" fill="#a4144b">JETISU</text>
+    <text x="1462" y="770" font-size="36" fill="#d95a00">ALMATY</text>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#060606" text-anchor="middle">
+    <circle cx="1087" cy="285" r="7" fill="#fff" stroke="#000" stroke-width="4"/><text x="1087" y="273" font-size="24">ASTANA</text>
+    <circle cx="1390" cy="786" r="7" fill="#fff" stroke="#000" stroke-width="4"/><text x="1444" y="795" font-size="24">ALMATY</text>
+    <text x="994" y="872" font-size="24">SHYMKENT</text>
+    <circle cx="1323" cy="739" r="6" fill="#fff" stroke="#000" stroke-width="4"/><text x="1320" y="730" font-size="24">Qonaev</text>
+    <circle cx="1122" cy="838" r="6" fill="#fff" stroke="#000" stroke-width="4"/><text x="1148" y="830" font-size="24">Taraz</text>
+    <circle cx="1002" cy="146" r="6" fill="#fff" stroke="#000" stroke-width="4"/><text x="1042" y="170" font-size="24">Kokshetau</text>
+    <circle cx="989" cy="40" r="5" fill="#fff" stroke="#000" stroke-width="4"/><text x="980" y="63" font-size="24">Petropavl</text>
+    <circle cx="1576" cy="303" r="5" fill="#fff" stroke="#000" stroke-width="4"/><text x="1610" y="293" font-size="24">Oskemen</text>
+    <circle cx="220" cy="490" r="6" fill="#fff" stroke="#000" stroke-width="4"/><text x="257" y="484" font-size="24">Atyrau</text>
+    <circle cx="145" cy="713" r="5" fill="#fff" stroke="#000" stroke-width="4"/><text x="187" y="722" font-size="24">Aktau</text>
+    <circle cx="486" cy="324" r="5" fill="#fff" stroke="#000" stroke-width="4"/><text x="482" y="347" font-size="24">Aktobe</text>
+    <circle cx="768" cy="653" r="6" fill="#fff" stroke="#000" stroke-width="4"/><text x="724" y="640" font-size="24">BAIKONUR</text>
+  </g>
+</svg>
